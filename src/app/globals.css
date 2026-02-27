@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 195 40% 96%;
+    --foreground: 200 50% 10%;
+    --card: 0 0% 100%;
+    --card-foreground: 200 50% 10%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 200 50% 10%;
+    --primary: 195 85% 65%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 170 30% 90%;
+    --secondary-foreground: 200 50% 15%;
+    --muted: 195 20% 90%;
+    --muted-foreground: 200 30% 40%;
+    --accent: 170 45% 80%;
+    --accent-foreground: 200 50% 10%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 195 30% 88%;
+    --input: 195 30% 88%;
+    --ring: 195 85% 65%;
+    --radius: 1rem;
+    --chart-1: 195 85% 65%;
+    --chart-2: 170 45% 80%;
+    --chart-3: 195 30% 40%;
+    --chart-4: 43 74% 66%;
+    --chart-5: 27 87% 67%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-body;
+  }
+}
+
+.glass-card {
+  @apply bg-white/70 backdrop-blur-md border border-white/20 shadow-lg;
+}
+
+.sky-gradient {
+  background: linear-gradient(180deg, #5ccbf0 0%, #ebf3f6 100%);
+}
